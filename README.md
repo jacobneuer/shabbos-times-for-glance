@@ -4,6 +4,8 @@ A self-hosted Python app that turns local candle-lighting and Havdalah times, Pa
 
 ![Three separate Glance screens showing two Shabbos candles, a braided Havdalah candle, and Parshas HaShavua](previews/shabbos-and-parshas.png)
 
+[Questions, bug reports, and contributions](#questions-and-contributions)
+
 ## Preview gallery
 
 All times and dates in these images are samples. Each panel on a sheet represents one Glance screen.
@@ -92,6 +94,16 @@ python3 shabbat_glance.py --sample --width 64 --screen davening --page 2 --outpu
 - [Hebcal](https://www.hebcal.com/home/developer-apis) provides Shabbos times, the weekly reading, the Jewish calendar, and local sunset.
 - [Zmanim by Amud - getamud.com](https://getamud.com/) provides the daily davening changes.
 - This is an independent project for compatible GLANCE displays.
+
+## Questions and contributions
+
+[Open a GitHub issue](https://github.com/jacobneuer/shabbos-times-for-glance/issues/new) to reach the maintainer, ask a question, report a bug, or suggest a feature. For a bug, include your GLANCE model, panel width, Python version, and steps to reproduce it. Mention whether it happens in sample mode or with live data. Please leave device MAC addresses, private URLs, and credentials out of public issues.
+
+To contribute a fix, icon, or documentation update:
+
+1. Fork the repo and make your changes on a branch.
+2. If you change a screen, run the app in sample mode at the affected widths. Include a preview PNG in the pull request so it can be reviewed at panel size.
+3. [Open a pull request](https://github.com/jacobneuer/shabbos-times-for-glance/compare). Describe what changed and how you checked it. Link a related issue if there is one.
 
 ## License
 
