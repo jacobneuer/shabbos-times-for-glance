@@ -2,7 +2,18 @@
 
 A self-hosted Python app that turns local candle-lighting and Havdalah times, the weekly parsha, holiday icons, and davening reminders into pixel-art PNGs for GLANCE displays. It can also serve the same images to a phone browser.
 
-![Sample Shabbos times on a Glance panel](preview.png)
+![Three separate Glance screens showing two Shabbos candles, a braided Havdalah candle, and the weekly parsha](preview.png)
+
+## Preview gallery
+
+All times and dates in these images are samples. Each panel on a sheet represents one Glance screen.
+
+- **Shabbos:** [Candle-lighting](previews/candles.png), [Havdalah](previews/havdalah.png), and [parsha](previews/parsha.png)
+- **Holidays:** [All holiday icons](previews/holidays.png), including the Rosh Hashanah apple, Pesach and Pesach Sheni matzah, and the Shavuos luchos
+- **Davening:** [Icon sheet 1](previews/davening-1.png), [icon sheet 2](previews/davening-2.png), and [icon sheet 3](previews/davening-3.png). The gallery includes alternate labels and previews for reminders that the live rotation filters out.
+- **Two reminders on one screen:** [Ya’aleh Veyavo and Al Hanissim together](previews/davening-overlap.png)
+
+The pixel art is built into the Python script. You can generate any individual preview using the `--yom-tov-preview` or `--davening-preview` options.
 
 ## Compatibility
 
