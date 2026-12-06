@@ -465,16 +465,16 @@ def render(width, times, screen="both", *, parsha=None, davening=(), holiday=Non
                     draw(heading, icon_span, 3, text_span, BLUE)
                     draw(label, icon_span, 15 if scale == 2 else 18, text_span, WHITE, scale)
         elif screen == "parsha":
-            label = parsha or "NO PARSHA"
+            label = parsha or "NO READING"
             scale = 2 if width > 64 and (len(label) * 6 - 1) * 2 <= width else 1
             lines = wrap(label, width=(width + 1) // 6)
             if len(lines) > 3:
-                lines = ["NO PARSHA"]
+                lines = ["NO READING"]
                 scale = 1
             festival_reading = label.startswith("CHOL HAMOED ") or any(
                 label == holiday_label for _, holiday_label in YOM_TOV_PREVIEWS.values()
             )
-            heading = "READING" if festival_reading else "PARSHA"
+            heading = "READING" if festival_reading else "PARSHAT"
             draw(heading, 0, 0 if len(lines) == 3 else 3, width, BLUE)
             first_row = 9 if len(lines) == 3 else 13 if len(lines) == 2 else 16
             for index, line in enumerate(lines):
