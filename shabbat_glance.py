@@ -474,7 +474,7 @@ def render(width, times, screen="both", *, parsha=None, davening=(), holiday=Non
             festival_reading = label.startswith("CHOL HAMOED ") or any(
                 label == holiday_label for _, holiday_label in YOM_TOV_PREVIEWS.values()
             )
-            heading = "READING" if festival_reading else "PARSHAT"
+            heading = "READING" if festival_reading else "PARSHAS"
             draw(heading, 0, 0 if len(lines) == 3 else 3, width, BLUE)
             first_row = 9 if len(lines) == 3 else 13 if len(lines) == 2 else 16
             for index, line in enumerate(lines):

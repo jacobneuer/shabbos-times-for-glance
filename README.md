@@ -1,14 +1,14 @@
 # Shabbos Times for Glance
 
-A self-hosted Python app that turns local candle-lighting and Havdalah times, Parshat HaShavua, holiday icons, and davening reminders into pixel-art PNGs for GLANCE displays. It can also serve the same images to a phone browser.
+A self-hosted Python app that turns local candle-lighting and Havdalah times, Parshas HaShavua, holiday icons, and davening reminders into pixel-art PNGs for GLANCE displays. It can also serve the same images to a phone browser.
 
-![Three separate Glance screens showing two Shabbos candles, a braided Havdalah candle, and Parshat HaShavua](preview.png)
+![Three separate Glance screens showing two Shabbos candles, a braided Havdalah candle, and Parshas HaShavua](preview.png)
 
 ## Preview gallery
 
 All times and dates in these images are samples. Each panel on a sheet represents one Glance screen.
 
-- **Shabbos:** [Candle-lighting](previews/candles.png), [Havdalah](previews/havdalah.png), and [Parshat](previews/parsha.png)
+- **Shabbos:** [Candle-lighting](previews/candles.png), [Havdalah](previews/havdalah.png), and [Parshas](previews/parsha.png)
 - **Holidays:** [All holiday icons](previews/holidays.png), including the Rosh Hashanah apple, Pesach and Pesach Sheni matzah, and the Shavuos luchos
 - **Davening:** [Icon sheet 1](previews/davening-1.png), [icon sheet 2](previews/davening-2.png), and [icon sheet 3](previews/davening-3.png). The gallery includes alternate labels and previews for reminders that the live rotation filters out.
 - **Two reminders on one screen:** [Ya’aleh Veyavo and Al Hanissim together](previews/davening-overlap.png)
@@ -47,7 +47,7 @@ In **GLANCE Setup → Private Apps → +**, paste a full URL such as `http://192
 | --- | --- |
 | `/candles.png` | Friday candle-lighting with two candles |
 | `/havdalah.png` | Havdalah with a braided candle and a day label when Havdalah is delayed |
-| `/parsha.png` | Parshat HaShavua or festival reading |
+| `/parsha.png` | Parshas HaShavua or festival reading |
 | `/yom-tov.png` | The holiday name and icon on supported dates |
 | `/davening.png?page=1` | The first two davening reminders |
 | `/davening.png?page=2` | The next two reminders |
